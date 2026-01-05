@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+
+  <circle cx="500" cy="500" r="500" fill="#6F3BB2"/>
+
+  <text
+
+    x="500"
+
+    y="560"
+
+    text-anchor="middle"
+
+    font-size="360"
+
+    fill="#FFFFFF"
+
+    font-family="Georgia, Times New Roman, serif"
+
+    font-weight="600">
+
+    NJC
+
+  </text>
+
+</svg>
